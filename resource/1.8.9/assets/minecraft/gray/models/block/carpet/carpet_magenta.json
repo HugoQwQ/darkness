@@ -1,0 +1,7 @@
+{
+    "parent": "block/carpet",
+    "textures": {
+        "particle": "blocks/gray/carpet/wool_colored_magenta",
+        "wool": "blocks/gray/carpet/wool_colored_magenta"
+    }
+}

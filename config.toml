@@ -1,0 +1,119 @@
+# 0 ~ 1, 0 = black, 1 = gray
+brightness = 0.4
+
+# Grayscale the cover image (pack.png) or not
+build_cover_image = true
+
+[texture]
+blocks = true
+# The color of the grass / leaves depends on the colormap
+# But still, some of their textures can never be changed by the resource pack
+colormap = true
+# The dither effect
+effect = true
+entity = true
+environment = true
+font = false
+gui = false
+items = false
+# The miscellaneous textures (e.g. enchanted glint, shadow, vignette etc.)
+misc = true
+map = false
+models = false
+painting = true
+particle = false
+
+[texture.optifine]
+sky = true
+anim = true
+ctm = true
+
+[whitelist]
+
+[whitelist.blocks]
+carpet = false
+ladder = true
+wood = false
+wool = true
+end_stone = true
+bed = true
+tnt = true
+glass = false
+stained_glass = true
+portal = false
+hardened_clay = false
+stained_hardened_clay = false
+
+[whitelist.blocks.water]
+flow = true
+still = true
+
+[whitelist.blocks.lava]
+flow = true
+still = true
+
+[whitelist.entity]
+living = true
+armorstand = false
+arrow = true
+chest = true
+banner = false
+banner_base = false
+beacon_beam = false
+boat = false
+enchanting_table_book = false
+end_portal = false
+endercrystal = false
+experience_orb = false
+explosion = false
+lead_knot = false
+minecart = false
+sign = false
+
+[whitelist.environment]
+clouds = false
+end_sky = false
+moon = false
+rain = false
+snow = false
+sun = false
+
+[whitelist.gui]
+achievement = false
+book = false
+container = false
+demo_background = false
+icons = false
+options_background = false
+# Preset world icon for new world generation
+presets = false
+# Selection arrow in resource pack menu
+resource_packs = false
+server_selection = false
+spectator_widgets = false
+stream_indicator = false
+# Include title text and background image
+title = false
+widgets = false
+
+[whitelist.misc]
+enchanted_item_glint = true
+forcefield = true
+pumpkinblur = true
+# The dark shadow under entities
+shadow = true
+# The color fog while player is under the water, vanilla is light blue
+underwater = false
+unknown_pack = false
+unknown_server = false
+# The black vignette effect around the screen
+vignette = true
+
+[whitelist.particle]
+footprint = true
+# Most of the vanilla particles
+particles = false
+
+# Isolating Blocks and Items.
+# For blocks where its form of the item is the block itself.
+isolate = true
